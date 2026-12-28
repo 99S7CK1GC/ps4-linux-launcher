@@ -1,0 +1,11 @@
+# Build outputs
+build/
+eboot.bin
+pkg.gp4
+sce_sys/param.sfo
+*.pkg
+
+# Third-party / external binaries (copy locally before building; see README.md)
+assets/payload.bin
+sce_module/*.prx
+sce_sys/about/right.sprx
