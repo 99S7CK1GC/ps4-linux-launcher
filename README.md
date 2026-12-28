@@ -15,7 +15,7 @@ GUI payload launchers initialize `SceVideoOut` / `SceGnmDriver` and keep them ac
 
 - Compiles cleanly with `-Wall -Wextra -Wpedantic -Werror` using OpenOrbis PS4 Toolchain `v0.5.4` (`clang` + `ld.lld`).
 - Built FPKG (`IV0000-LNXL00001_00-BOOTLINUX0000000.pkg`, `6,619,136` bytes) passes `PkgTool.Core pkg_validate` (all hashes and signatures `[OK]`).
-- **Hardware testing pending** (not yet confirmed on a physical PS4).
+- **Hardware-verified** on PS4 CUH-1116 (FW 11.00) with GoldHEN BinLoader Server enabled (PC-free launch from XMB).
 
 ## Requirements
 
